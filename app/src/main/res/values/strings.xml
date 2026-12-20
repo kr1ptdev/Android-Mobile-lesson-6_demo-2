@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Material Demo 2</string>
+    <string name="fab_desc">Добавить</string>
+    <string name="fab_clicked">FAB нажата</string>
+    <string name="action_undo">Отменить</string>
+    <string name="undo_clicked">Отмена нажата</string>
+    <string name="nav_persons">Сотрудники</string>
+    <string name="nav_text">Текст</string>
+    <string name="nav_info">Информация</string>
+    <string name="tab_persons">Сотрудники</string>
+    <string name="tab_text">Текст</string>
+    <string name="tab_info">Информация</string>
+    <string name="person_clicked">Нажат: %1$s</string>
+</resources>
